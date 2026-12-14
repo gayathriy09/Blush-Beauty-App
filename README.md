@@ -3,40 +3,37 @@
 
 ![Blush Beauty Shopping App](Blush%20-%20Beauty%20shopping%20app.jpg)
 
-## Project Overview
 
+## About the Project
 Blush is a beauty shopping app designed to make online beauty shopping simple and enjoyable.
 
 Users can explore beauty products based on their skin type, preferences, and budget.
 
-## Screens
-
-This project includes **22 UI Screens** designed to provide a smooth and user-friendly shopping experience.
-
-## Tools Used
-
-- Figma
+## Project Goals
+- Simple and user-friendly interface
+- Easy product discovery
+- Smooth shopping experience
+- Personalized product selection
 
 ## Key Features
-
-- User Onboarding
-- Login and Signup
 - Home Screen
 - Product Categories
 - Search and Filters
 - Product Details
 - Shade Selection
-- Wishlist
 - Shopping Cart
-- Checkout
-- Order Confirmation
 - User Profile
 
-## Design Process
-
-- Understanding User Needs
-- User Flow
-- Wireframing
-- UI Design
+## Tools Used
+- Figma
+- UI/UX Design
 - Prototyping
+- Adobe Illustrator
+- Adobe Photoshop
+- Canva
+- Chatgpt
+- Google Stich
+
+## Designed By
+Gayathri Yenugula
 
