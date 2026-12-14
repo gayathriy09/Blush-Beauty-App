@@ -24,6 +24,11 @@ Users can explore beauty products based on their skin type, preferences, and bud
 - Figma
 - UI/UX Design
 - Prototyping
+- Chatgpt
+- Adobe Illustrator
+- Adobe Photoshop
+- Canva
+- Google stich
 
 ## Designed By
 Gayathri Yenugula
