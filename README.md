@@ -1,5 +1,8 @@
 # Blush - Beauty Shopping App
 
+![Blush Beauty Shopping App](Blush%20-%20Beauty%20shopping%20app.jpg)
+
+
 ## About the Project
 Blush is a beauty shopping app designed to make online beauty shopping simple and enjoyable.
 
